@@ -6,7 +6,7 @@
 [![NIST FIPS 203](https://img.shields.io/badge/PQC-ML--KEM--512%20(FIPS%20203)-purple.svg)](https://csrc.nist.gov/pubs/fips/203/final)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> **Submitted to IEEE GLOBECOM 2026 — CISS Symposium**  
+> **Submitted to CyberNet 2026 ACM MobiHoc Workshop**  
 > *PQ-FL-IDS: A Post-Quantum Safe Federated Edge Intrusion Detection Scheme underlying 6G*  
 
 ---
